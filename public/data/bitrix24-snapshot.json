@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T19:15:21.181Z",
+  "updatedAt": "2026-12-10T21:10:31.448Z",
   "portalHost": "utf.bitrix24.ru",
   "seoProjectName": "SEO",
   "seoProjectGroupId": "46",
@@ -39659,7 +39659,5 @@
       }
     ]
   },
-  "errors": [
-    "task.commentitem.getlist task 21738: fetch failed"
-  ]
+  "errors": []
 }
