@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T20:57:57.944Z",
+  "updatedAt": "2026-12-13T20:12:03.888Z",
   "portalHost": "utf.bitrix24.ru",
   "seoProjectName": "SEO",
   "seoProjectGroupId": "46",
@@ -5588,19 +5588,6 @@
       "updatedAt": "2026-10-16T14:37:04+03:00",
       "status": "1",
       "text": "- Изменена генерация sitemap по тегам (brend, pol, meganizm, material-filtr, razmery-filtr, remeshok) - убраны числа из slug тегов - 301 при не точном совпадении сменена на 404 - убран опредупреждение о ошибке",
-      "filesCount": 0
-    },
-    {
-      "id": "6992",
-      "taskId": "21668",
-      "taskTitle": "smart-spb.pro — довести фильтр проектов",
-      "commentId": "0",
-      "createdById": "642",
-      "createdByName": "Азаренко Константин",
-      "createdAt": "2026-10-16T14:30:52+03:00",
-      "updatedAt": "2026-10-16T14:30:52+03:00",
-      "status": "1",
-      "text": "- Фильтр добавлен в десктопную и мобильную версию - Логику сброса откатил (категория не сбрасывается)",
       "filesCount": 0
     },
     {
@@ -39659,5 +39646,7 @@
       }
     ]
   },
-  "errors": []
+  "errors": [
+    "tasks.task.result.list task 21668: fetch failed"
+  ]
 }
