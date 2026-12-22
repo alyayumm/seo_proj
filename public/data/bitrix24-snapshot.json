@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T13:24:50.206Z",
+  "updatedAt": "2026-12-22T12:54:57.521Z",
   "portalHost": "utf.bitrix24.ru",
   "seoProjectName": "SEO",
   "seoProjectGroupId": "46",
@@ -5645,6 +5645,20 @@
   ],
   "crm": {
     "leads": [
+      {
+        "id": "29818",
+        "title": "Смена Ответственного",
+        "entityType": "lead",
+        "assignedById": "564",
+        "assignedByName": "Евстратьева Кристина",
+        "stageId": "UC_EXW3N0",
+        "createdTime": "2026-12-22T12:47:08+03:00",
+        "updatedTime": "2026-12-22T12:47:11+03:00",
+        "closedTime": "",
+        "companyId": "0",
+        "contactIds": [],
+        "customFields": {}
+      },
       {
         "id": "29816",
         "title": "Смена Ответственного",
@@ -12684,23 +12698,27 @@
         "companyId": "0",
         "contactIds": [],
         "customFields": {}
-      },
-      {
-        "id": "28796",
-        "title": "Tips and Toes - Creek Beach",
-        "entityType": "lead",
-        "assignedById": "36",
-        "assignedByName": "Юмаева Алина",
-        "stageId": "NEW",
-        "createdTime": "2025-01-22T18:39:56+03:00",
-        "updatedTime": "2025-01-22T18:39:56+03:00",
-        "closedTime": "",
-        "companyId": "0",
-        "contactIds": [],
-        "customFields": {}
       }
     ],
     "deals": [
+      {
+        "id": "7476",
+        "title": "M'resto",
+        "entityType": "deal",
+        "assignedById": "564",
+        "assignedByName": "Евстратьева Кристина",
+        "stageId": "NEW",
+        "createdTime": "2026-12-22T12:56:12+03:00",
+        "updatedTime": "2026-12-22T12:57:45+03:00",
+        "closedTime": "",
+        "companyId": "0",
+        "contactIds": [],
+        "customFields": {
+          "ufCrm_1732632849809": "mresto.clients.site",
+          "ufCrmDealAmoJrcxsmqxxwfbemzy": "Махачкала",
+          "ufCrmDealAmoMwhefxzsqryuxhjw": 1
+        }
+      },
       {
         "id": "7474",
         "title": "17/21 arch",
@@ -22082,26 +22100,6 @@
           "ufCrm_66E04184C82FD": "импорт_пекарни_мск",
           "ufCrm_66E17834BD3FE": "https://yandex.ru/maps/org/khleb_da_vypechka/[телефон скрыт]/",
           "ufCrm_66FE502C65784": "48"
-        }
-      },
-      {
-        "id": "6334",
-        "title": "Китайские новости",
-        "entityType": "deal",
-        "assignedById": "36",
-        "assignedByName": "Юмаева Алина",
-        "stageId": "UC_C06Q89",
-        "createdTime": "2024-10-18T17:27:22+03:00",
-        "updatedTime": "2024-11-13T10:12:03+03:00",
-        "closedTime": "",
-        "companyId": "0",
-        "contactIds": [
-          "1940"
-        ],
-        "customFields": {
-          "ufCrm_66E04184C82FD": "импорт_срестораны_мск",
-          "ufCrm_66E17834BD3FE": "https://yandex.ru/maps/org/kitayskiye_novosti/[телефон скрыт]/",
-          "ufCrm_66FE502C65784": "1195"
         }
       }
     ],
